@@ -20,3 +20,16 @@ After filtering out mixed units and missing values, the accurate average cholest
 
 3.What is the average test value for Cholesterol?
 <img width="711" height="419" alt="Capture 4" src="https://github.com/user-attachments/assets/b8e778d2-3464-4627-aa7a-6b746b04078b" />
+
+
+https://chat.deepseek.com/a/chat/s/01ba77a4-2425-4199-ac1d-0205520f07cf#:~:text=4.%20CTE%20(Common,and%20sorted%20them.
+
+<img width="686" height="583" alt="Portfolio5" src="https://github.com/user-attachments/assets/73445ead-ff15-40d8-aab3-6ba6bec8d5a4" />
+
+
+5. Window Functions for Ranking
+I used the ROW_NUMBER() window function to rank glucose test values within each hospital. This is useful for identifying the highest and lowest values in specific categories.
+
+
+<img width="732" height="600" alt="pORTFOLIO6" src="https://github.com/user-attachments/assets/065ba4b8-abf1-4b28-ace8-aa627784976c" />
+
