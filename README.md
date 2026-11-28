@@ -22,7 +22,8 @@ After filtering out mixed units and missing values, the accurate average cholest
 <img width="711" height="419" alt="Capture 4" src="https://github.com/user-attachments/assets/b8e778d2-3464-4627-aa7a-6b746b04078b" />
 
 
-https://chat.deepseek.com/a/chat/s/01ba77a4-2425-4199-ac1d-0205520f07cf#:~:text=4.%20CTE%20(Common,and%20sorted%20them.
+4. CTE (Common Table Expression) for Clean Aggregation
+I used a WITH statement to create a temporary table that calculated the total tests and average cholesterol per hospital, then rounded the results and sorted them.
 
 <img width="686" height="583" alt="Portfolio5" src="https://github.com/user-attachments/assets/73445ead-ff15-40d8-aab3-6ba6bec8d5a4" />
 
